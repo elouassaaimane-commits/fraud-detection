@@ -1,0 +1,6 @@
+venv/
+mlflow.db
+mlruns/
+models/
+__pycache__/
+.ipynb_checkpoints/
