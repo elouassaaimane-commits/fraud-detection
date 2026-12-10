@@ -1,6 +1,8 @@
 venv/
 mlflow.db
 mlruns/
-models/
+models/*
 __pycache__/
 .ipynb_checkpoints/
+!models/model_rf.joblib
+.pytest_cache/

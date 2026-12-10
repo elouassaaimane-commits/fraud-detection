@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Installer les dependances
+        run: |
+          pip install -r requirements-api.txt
+          pip install pytest httpx
+      - name: Lancer les tests
+        run: python -m pytest -v
+
+  docker:
+    runs-on: ubuntu-latest
+    needs: tests
+    steps:
+      - uses: actions/checkout@v4
+      - name: Construire l image Docker
+        run: docker build -t fraud-api .
+      - name: Verifier que le conteneur repond
+        run: |
+          docker run -d --name fraud-api -p 8000:8000 fraud-api
+          for i in $(seq 1 15); do
+            curl -sf http://localhost:8000/ && exit 0
+            sleep 2
+          done
+          docker logs fraud-api
+          exit 1
