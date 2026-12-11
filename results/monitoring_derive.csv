@@ -1,0 +1,61 @@
+lot,variable,psi,ks,derive
+Lot normal,Time,0.0019,0.0139,False
+Lot normal,V1,0.0011,0.0093,False
+Lot normal,V2,0.0021,0.009,False
+Lot normal,V3,0.0006,0.0099,False
+Lot normal,V4,0.0011,0.0091,False
+Lot normal,V5,0.0042,0.0115,False
+Lot normal,V6,0.0012,0.0138,False
+Lot normal,V7,0.0013,0.0134,False
+Lot normal,V8,0.001,0.0079,False
+Lot normal,V9,0.0015,0.0072,False
+Lot normal,V10,0.0016,0.0083,False
+Lot normal,V11,0.0017,0.012,False
+Lot normal,V12,0.0013,0.017,False
+Lot normal,V13,0.0031,0.0171,False
+Lot normal,V14,0.002,0.0143,False
+Lot normal,V15,0.0016,0.0114,False
+Lot normal,V16,0.0016,0.0103,False
+Lot normal,V17,0.0028,0.0126,False
+Lot normal,V18,0.0019,0.0126,False
+Lot normal,V19,0.0014,0.0066,False
+Lot normal,V20,0.0007,0.0113,False
+Lot normal,V21,0.0012,0.0114,False
+Lot normal,V22,0.0021,0.0106,False
+Lot normal,V23,0.0025,0.0134,False
+Lot normal,V24,0.0021,0.0127,False
+Lot normal,V25,0.003,0.0172,False
+Lot normal,V26,0.0013,0.0101,False
+Lot normal,V27,0.0022,0.0094,False
+Lot normal,V28,0.0012,0.0177,False
+Lot normal,Amount,0.0041,0.0221,False
+Lot avec dérive,Time,0.0014,0.017,False
+Lot avec dérive,V1,1.3196,0.4389,True
+Lot avec dérive,V2,0.0011,0.0078,False
+Lot avec dérive,V3,1.3811,0.4252,True
+Lot avec dérive,V4,0.611,0.3192,True
+Lot avec dérive,V5,0.0018,0.0152,False
+Lot avec dérive,V6,0.0024,0.0146,False
+Lot avec dérive,V7,0.0022,0.0094,False
+Lot avec dérive,V8,0.0016,0.0096,False
+Lot avec dérive,V9,0.0019,0.0086,False
+Lot avec dérive,V10,0.0018,0.0137,False
+Lot avec dérive,V11,0.0019,0.0134,False
+Lot avec dérive,V12,0.0013,0.009,False
+Lot avec dérive,V13,0.0006,0.0122,False
+Lot avec dérive,V14,4.3623,0.8062,True
+Lot avec dérive,V15,0.0032,0.0185,False
+Lot avec dérive,V16,0.0012,0.0133,False
+Lot avec dérive,V17,0.0022,0.0098,False
+Lot avec dérive,V18,0.001,0.0078,False
+Lot avec dérive,V19,0.0021,0.0142,False
+Lot avec dérive,V20,0.0015,0.0157,False
+Lot avec dérive,V21,0.0041,0.0261,False
+Lot avec dérive,V22,0.0024,0.0137,False
+Lot avec dérive,V23,0.0039,0.0164,False
+Lot avec dérive,V24,0.0015,0.0095,False
+Lot avec dérive,V25,0.0012,0.0107,False
+Lot avec dérive,V26,0.0009,0.0156,False
+Lot avec dérive,V27,0.0015,0.0104,False
+Lot avec dérive,V28,0.0013,0.0128,False
+Lot avec dérive,Amount,0.373,0.2257,True
